@@ -1,0 +1,33 @@
+# Public feeds for learn_candidates.py（2026-12-03 实测）
+# Metadata / titles only — do NOT commit article bodies.
+# Lines starting with # are ignored.
+
+# --- 国内科技商业：长 description 或 content:encoded，适合筛题 ---
+# 虎嗅（长 description，无 encoded）
+https://rss.huxiu.com/
+# 雷峰网（长 description）
+https://www.leiphone.com/feed
+# 36氪（必须 www；裸域会返回 HTML 拦截页）
+https://www.36kr.com/feed-article
+# 钛媒体（content:encoded 近全文；会员稿可能截断）
+https://www.tmtpost.com/rss.xml
+# 爱范儿（content:encoded 近全文；个别短视频稿极短）
+https://www.ifanr.com/feed
+# GameLook（content:encoded 近全文；偶发 SSL 失败，可重试）
+https://www.gamelook.com.cn/feed
+
+# --- 国际游戏 / 文化：多为标题+短摘要，当选题雷达 ---
+https://www.polygon.com/rss/index.xml
+https://www.rockpapershotgun.com/feed
+https://www.gamesindustry.biz/feed
+https://kotaku.com/feed
+# Otaku USA（encoded 近全文；更新偏慢）
+https://otakuusamagazine.com/feed/
+
+# --- 标题雷达 / 短 dek only（无全文）---
+# The Economist（栏目 RSS；仅短 dek）
+https://www.economist.com/latest/rss.xml
+https://www.economist.com/science-and-technology/rss.xml
+https://www.economist.com/business/rss.xml
+
+# 失效时改本文件；深度说明见 references/learning/sources-text.md
