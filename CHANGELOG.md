@@ -1,0 +1,79 @@
+# Changelog
+
+## 1.3.2 — 2026-12-03
+
+### Distribution
+
+- 公开 GitHub：`liuhuaian01/bbgtalk-writing-skill`（DSH 市场发现）
+- LICENSE 改为允许公开仓 / DSH 安装（仍非 OSI 开源）
+- `agents/deepseek.md` / README 补市场安装说明
+
+### Changed
+
+- 写入已实测 RSS 清单 `tools/feeds.example.txt`（虎嗅/雷峰/36氪www/钛媒体/爱范儿/GameLook + 国际雷达源）
+- `sources-text.md` 补 RSS 深度列；`public-study-limits` 约定本地成片训练素材暂缓、先公开学习  
+- `learn_candidates.py`：短英文关键词按词界匹配；UA 微调
+
+## 1.3.1 — 2026-12-03
+
+### Changed
+
+- 小Lin说学习样本改**近作**：新增 `study-xiaolin-gta-bet`、`study-xiaolin-recent-hot`；退役年度盘点卡  
+- 刷新 `structure-xiaolin`：近作双形态（短商业叙事 / 硬核账户课 / 热点六步剖）  
+
+## 1.3.0 — 2026-12-03
+
+### Added
+
+- `learning/public-study-limits.md`：公开自学边界 + 证据级别 L1–L4  
+- 公开学习技法卡：小Lin说（后改为近作，见 1.3.1）、GMTK MDA、Asianometry TSMC 卡点叙事、木鱼主题切割  
+- 明确：Agent 可访公开站/社媒提炼技法；不存全文/成片；L4 须主理人确认  
+
+## 1.2.0 — 2026-12-03
+
+### Added
+
+- `rewrite-deai.md`：改写/去 AI 味诊断→改写顺序→句级替换→开篇对照  
+- `topic-card.md`：选题卡模板  
+- 结构范式：`structure-asianometry.md`、`structure-muyu.md`  
+- 加厚 `genres/reviews.md`、`genres/people.md`、`platforms/social.md`  
+
+### Changed
+
+- `SKILL.md` 索引挂钩改写工序与选题卡  
+
+## 1.1.0 — 2026-12-03
+
+### Added
+
+- `references/draft-checklist.md`：成稿硬规则/文风/视频交付自检；工作流强制挂钩  
+- `learning/technique-card-text.md`：图文技法卡模板  
+- `learning/cards/structure-xiaolin.md` · `structure-gmtk.md`：结构范式卡（只借讲法）  
+- 视频：`scripts.md` 长文→口播工序、栏目口感、反模式、框架先行骨架；`planning.md` 一判多端  
+
+### Changed
+
+- `SKILL.md` / `00-routing.md` 交付前指向自检卡  
+
+## 1.0.1 — 2026-12-03
+
+### Added
+
+- `assets/icon.png` / `icon-small.png` 技能图标；frontmatter `metadata.icon`；`agents/openai.yaml` 图标字段
+
+## 1.0.0 — 2026-12-02
+
+### Added
+
+- BBGTALK writing skill：选题策划与撰写（图文多体裁、多平台、视频口播）
+- `references/`：账号边界、路由、信源 S/A/B、文风 DNA、体裁、平台、视频、长文→多形式报道
+- `references/learning/`：半自动学习流水线、图文源、国内外知识类博主池、待审表与视频技法卡
+- `tools/learn_candidates.py`：公开 RSS → 待审 CSV（不存正文）
+- 多平台安装说明：Cursor / WorkBuddy / DeepSeek Harness / Claude Code / Codex
+- 专有许可 `LICENSE`（不开源）
+- `tools/pack_release.sh`：私有发行 zip 打包
+
+### Notes
+
+- 运营 SOP / 发布追踪真源仍在本机运营工作区，本 Skill 不做运营闭环
+- 学习流水线 v1 为半自动；技法回写须人工确认

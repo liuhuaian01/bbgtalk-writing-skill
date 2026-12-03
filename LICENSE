@@ -1,0 +1,24 @@
+PROPRIETARY — SOURCE AVAILABLE FOR AGENT INSTALL
+
+Copyright (c) 2026 BBGTALK. All rights reserved.
+
+This Agent Skill (including SKILL.md, references/, tools/, agents/, assets/,
+and release archives) is proprietary to BBGTALK.
+
+## Allowed
+
+- Publish this repository on GitHub for discovery and install via DeepSeek Harness
+  / DSH Marketplace (and compatible agent skill directories)
+- Clone or unzip into `.dsh/skills/bbgtalk-writing/` (or `.agents/skills/…`) and use
+  the skill to produce BBGTALK content for the copyright holder or authorized operators
+- Private forks/backups that do not rebrand the skill as a third-party product
+
+## Not allowed
+
+- Relicense under MIT/Apache/GPL/CC or claim the skill is open-source software
+- Sell, sublicense, or redistribute the skill as a competing commercial product
+  without written permission
+- Remove this license notice or the BBGTALK attribution in SKILL.md / README
+
+No patent or trademark license is granted beyond the uses above.
+Contact the copyright holder for any other use.
