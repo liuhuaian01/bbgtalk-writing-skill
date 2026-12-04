@@ -108,11 +108,11 @@
 ## 三、v1 建议精读顺序（视频）
 
 1. **小Lin说** × 2（**近作**：如 GTA 商业叙事 + 一条硬核/热点 TOC；**不拆年度**）——只拆结构  
-2. **GMTK** × 2——游戏机制如何变成判断口播  
-3. **Asianometry** × 1——产业深挖口播骨架  
-4. **木鱼水心** × 1——主题层 vs 剧情层如何切割（对照我们的禁区）  
-5. **Super Eyepatch Wolf 或 Jacob Geller** × 1——长内容文化评论节奏  
-6. **Kurzgesagt 或 CGP Grey** × 1——极限清晰的说明文口播  
+2. **GMTK** × 2——已落地：MDA + 起承转结四拍  
+3. **Asianometry** × 1——已落地 TSMC 卡点卡  
+4. **木鱼水心** × 1——已落地主题切割卡  
+5. **Super Eyepatch Wolf 或 Jacob Geller** × 1——已落地 SEW 纠错再评；Geller 可另开  
+6. **Kurzgesagt 或 CGP Grey** × 1——已落地 Kurzgesagt 流程/结构范式；CGP Grey 可另开  
 
 每条产出一张 `technique-card-video.md`，确认后再回写 Skill。
 

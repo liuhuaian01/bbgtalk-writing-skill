@@ -305,3 +305,16 @@ Agent 按学习池自行访问公开页（章节 TOC / 公开文稿结构），�
 ## 第十三轮：公开 RSS 落地 + 成片暂缓（v1.3.2）
 
 本地「小Lin说视频训练素材」体积过大无法上传。约定成片/字幕库留本机；云端继续公开学习：已把探针确认的 feed 写入 `tools/feeds.example.txt` 与 `sources-text.md`。小Lin说近作技法卡仍以公开 TOC 为准，待轻量字幕再升 L3。
+
+---
+
+## 第十四轮：视频精读补齐 + 图文产业评论样例（v1.4.0）
+
+| 卡 | 证据级 | 借什么 |
+|----|--------|--------|
+| `study-gmtk-kishotenketsu` | L3 | 起承转结四拍教机制 |
+| `structure-kurzgesagt` / `study-kurzgesagt-process` | L2 | 说明文冷开与公开制作流程 |
+| `study-sew-bleach-revisit` | L2–L3 | 认账→重评→判断 |
+| `study-gi-ai-cloning-moat` | L3 | AI 克隆议题下的护城河写法 |
+
+本地成片训练素材仍暂缓；继续公开页精读。
