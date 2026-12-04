@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0 — 2026-12-05
+
+### Added
+
+- GMTK 第二张精读：`study-gmtk-kishotenketsu`（起承转结四拍）；刷新 `structure-gmtk` 双形态  
+- Kurzgesagt：`structure-kurzgesagt` + `study-kurzgesagt-process`（公开流程 / 说明文冷开）  
+- SEW：`study-sew-bleach-revisit`（纠错再评节奏）  
+- 图文：`study-gi-ai-cloning-moat`（GamesIndustry.biz Opinion → 产业评论骨架）  
+- `insight` / `reviews` / `video/scripts` 挂钩上述骨架  
+
 ## 1.3.2 — 2026-12-03
 
 ### Distribution

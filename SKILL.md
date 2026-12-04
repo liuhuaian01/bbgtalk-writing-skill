@@ -15,7 +15,7 @@ whenToUse: >-
 license: Proprietary
 metadata:
   author: BBGTALK
-  version: "1.3.2"
+  version: "1.4.0"
   icon: "./assets/icon.svg"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
   visibility: public
@@ -29,7 +29,7 @@ user-invocable: true
   <img src="assets/icon.svg" width="120" height="120" alt="bbgtalk-writing icon" />
 </p>
 
-**版本：** `1.3.2` · **许可：** 专有（Source Available）· 安装见 [README.md](README.md)
+**版本：** `1.4.0` · **许可：** 专有（Source Available）· 安装见 [README.md](README.md)
 
 ## 定位
 

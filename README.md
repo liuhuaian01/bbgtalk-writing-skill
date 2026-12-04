@@ -4,7 +4,7 @@
   <img src="assets/icon.svg" width="120" height="120" alt="bbgtalk-writing icon" />
 </p>
 
-**BBGTALK 专用写作 Skill（v1.3.2）** — 选题策划与撰写；在体裁 / 平台 / 视频差异中稳定 BBGTALK 文风。
+**BBGTALK 专用写作 Skill（v1.4.0）** — 选题策划与撰写；在体裁 / 平台 / 视频差异中稳定 BBGTALK 文风。
 
 **兼容：** Cursor · WorkBuddy · DeepSeek Harness · Claude Code · Codex  
 **许可：** 专有（Source Available，见 `LICENSE`） · **版权：** BBGTALK  

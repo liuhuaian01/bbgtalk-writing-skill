@@ -82,12 +82,17 @@
 | 卡 | 用途 |
 |----|------|
 | `cards/structure-xiaolin.md` | 近作双形态：短商业叙事 / 硬核账户课 / 热点六步剖 |
-| `cards/structure-gmtk.md` | 「机制命题 → 片段证据 → 判断」评测/作品口播 |
+| `cards/structure-gmtk.md` | 双形态：MDA 分析框架 / 起承转结四拍 |
 | `cards/structure-asianometry.md` | 「产业链卡点」产业深挖骨架 |
 | `cards/structure-muyu.md` | 作品讨论：主题层 vs 剧情层切割 |
 | `cards/study-xiaolin-gta-bet.md` | L2：近作 GTA 短商业叙事 TOC（非年度） |
 | `cards/study-xiaolin-recent-hot.md` | L2/L1：2026 秋冬近作对照 TOC |
 | `cards/study-gmtk-mda.md` | L3：MDA 框架→旋钮实验 |
+| `cards/study-gmtk-kishotenketsu.md` | L3：Mario 四拍 / 起承转结 |
+| `cards/structure-kurzgesagt.md` | 说明文冷开→机制分层→扭转收束 |
+| `cards/study-kurzgesagt-process.md` | L2：官方研究→多稿剧本流程 |
+| `cards/study-sew-bleach-revisit.md` | L2–L3：纠错再评开场链 |
+| `cards/study-gi-ai-cloning-moat.md` | L3：产业 Opinion 护城河骨架 |
 | `cards/study-asianometry-tsmc-copper.md` | L3：卡点类比→约束→超车窗 |
 | `cards/study-muyu-theme-cut.md` | L2：简介时间码切开剧情/解析 |
 
