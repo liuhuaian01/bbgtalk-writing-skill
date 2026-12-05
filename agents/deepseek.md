@@ -22,7 +22,7 @@
 git clone https://github.com/liuhuaian01/bbgtalk-writing-skill.git .dsh/skills/bbgtalk-writing
 
 # 或 zip
-unzip bbgtalk-writing-2.0.2.zip -d .dsh/skills/
+unzip bbgtalk-writing-2.0.3.zip -d .dsh/skills/
 ```
 
 ## DSH 插件 / 技能市场
@@ -41,4 +41,4 @@ bash tools/check_update.sh
 git -C .dsh/skills/bbgtalk-writing pull --ff-only origin main
 ```
 
-勿在 Agent 流程中伪造弹窗或催 Star；版本提示以 `check_update.sh` / `SKILL.md` 第 0 步为准。
+版本提示以 `check_update.sh` / `SKILL.md` 第 0 步为准。

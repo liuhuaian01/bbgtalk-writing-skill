@@ -4,7 +4,7 @@
   <img src="assets/icon.svg" width="120" height="120" alt="bbgtalk-writing icon" />
 </p>
 
-**BBGTALK 专用写作 Skill（v2.0.2）** — 选题策划与撰写；在体裁 / 平台 / 视频差异中稳定 BBGTALK 文风。
+**BBGTALK 专用写作 Skill（v2.0.3）** — 选题策划与撰写；在体裁 / 平台 / 视频差异中稳定 BBGTALK 文风。
 
 **架构：** 通用撰写方法论（独立的 `professional-writing` skill）＋ 本目录的 `style/`（BBGTALK 专属喜好与文风层）。改名单/栏目/喜好只动 `style/`，不碰通用 skill。
 
@@ -51,11 +51,6 @@ git fetch origin && git pull --ff-only origin main
 ```
 
 Agent 在有网时应按 `SKILL.md` 调用顺序第 0 步提示版本差异，**不会自动覆盖**本地文风定制。
-
-### 关于 Star / 好评
-
-Skill **不能**弹出 Cursor 或系统级窗口。也不应在写作流程里按使用时长催 GitHub Star。  
-若愿意支持，可自行给仓库点 Star：https://github.com/liuhuaian01/bbgtalk-writing-skill
 
 ---
 ## 目录

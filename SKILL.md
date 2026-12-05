@@ -10,7 +10,7 @@ whenToUse: >-
 license: Proprietary
 metadata:
   author: BBGTALK
-  version: "2.0.2"
+  version: "2.0.3"
   source: "https://github.com/liuhuaian01/bbgtalk-writing-skill"
   changelog: "https://github.com/liuhuaian01/bbgtalk-writing-skill/blob/main/CHANGELOG.md"
   icon: "./assets/icon.svg"
@@ -62,8 +62,6 @@ user-invocable: true
 9. **分发红线：** 抖音独家成片不得写成可同步其他视频平台。
 10. **产出是初稿**；不做发布催更或假数据复盘。
 11. **假靶 / 自我辩证（严禁）：**禁止自捏「若只读成×× / 很多人以为×× / 并不是砸钱而是」这类浅见，再郑重反驳。读者或材料没说过，就不要跟空气辩论。对立面须来自真实报道口径、当事人原话、可指认的流行读法，或事件本身的分叉；没有真实对立面时，**直接立判断**。细则见 `style/hard-rules.md`。
-12. **不伪造弹窗 / 不催 Star：**Skill 不能、也不应模拟系统弹窗。禁止在写作流程里定时/计次催 GitHub Star、好评或关注。README 可放一次软性邀请；仅当用户主动问「怎么支持」时再提仓库地址。
-
 ## 文风维护（持续吸收 / 定义 / 归纳 / 总结）
 
 1. 每次改稿、否写法、定口径 → 追加 `style/decisions.md`（不改历史）。
@@ -75,4 +73,3 @@ user-invocable: true
 - **推荐 git 安装**（便于检查与升级）：见 `README.md` / `agents/deepseek.md`。
 - **检查更新：** `bash tools/check_update.sh`（exit `1` = 有新版本）。
 - **升级：**在 skill 目录 `git pull --ff-only origin main`；若改过 `style/columns.md` / `preferences.md` / `sources/`，先备份再合并。
-- **不要**用 Skill 伪造「打星弹窗」或打断写作催好评。

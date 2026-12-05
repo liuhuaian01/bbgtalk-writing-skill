@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.3 — 2026-12-05
+
+### Removed
+
+- 打星相关：README 软性 Star 邀请、Skill/hard-rules 中「催 Star / 打星弹窗」规则与话术
+
+### Notes
+
+- 版本检查（`check_update.sh` / 调用顺序第 0 步）保留不变
+
 ## 2.0.2 — 2026-12-05
 
 ### Added
