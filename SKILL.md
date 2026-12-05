@@ -10,7 +10,7 @@ whenToUse: >-
 license: Proprietary
 metadata:
   author: BBGTALK
-  version: "2.0.0"
+  version: "2.0.1"
   icon: "./assets/icon.svg"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
   visibility: public
@@ -29,7 +29,7 @@ user-invocable: true
 
 1. 先用 `professional-writing` 做路由与工序：选题 → 体裁 → 平台 → 介质 → 成稿。
 2. 再套 `style/`：`account.md`（定位/边界）→ `voice-dna.md`（对标取舍）→ `hard-rules.md`（禁则）→ `style-index.md`（当前文风快照）。
-3. 交付前过 `professional-writing` 的 `draft-checklist.md`，并核对本 skill 的 `hard-rules.md`。
+3. 交付前过 `professional-writing` 的 `draft-checklist.md`，并核对本 skill 的 `hard-rules.md`（含假靶检查）。
 
 ## style/ 索引
 
@@ -58,6 +58,7 @@ user-invocable: true
 8. **评论：** 对事不对人；合作稿须披露。
 9. **分发红线：** 抖音独家成片不得写成可同步其他视频平台。
 10. **产出是初稿**；不做发布催更或假数据复盘。
+11. **假靶 / 自我辩证（严禁）：**禁止自捏「若只读成×× / 很多人以为×× / 并不是砸钱而是」这类浅见，再郑重反驳。读者或材料没说过，就不要跟空气辩论。对立面须来自真实报道口径、当事人原话、可指认的流行读法，或事件本身的分叉；没有真实对立面时，**直接立判断**。细则见 `style/hard-rules.md`。
 
 ## 文风维护（持续吸收 / 定义 / 归纳 / 总结）
 
