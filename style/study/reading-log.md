@@ -187,7 +187,7 @@
 | 卡兹克 | 爽文时间线+公开打脸自己；冷暖细节串珠；技术浪漫（菜谱/造物）；政治经济学「跟我有什么关系」；梗→古典升维；山顶之后 |
 | 差评/知危 | 污染图鉴田野；媒体话术拆台；泔水→艺术史；盲测揭晓；先体验再访谈；赛道利益链停一下 |
 
-更新本 Skill 时：每家再补读 3–5 篇新文，把新稳定技法写入 `voice-and-dna.md`，并在本文件追加条目。
+更新本 Skill 时：每家再补读 3–5 篇新文，把新稳定技法写入 `voice-dna.md`，并在本文件追加条目。
 
 ---
 
@@ -218,7 +218,7 @@
 - 抖音/B站影视口播差异（短钩子 vs 中长深读）
 - 平台口播节奏：前 3 秒、15–20 秒小爆点（抖音）；B站章节转折
 
-对应 DNA 条目见 `voice-and-dna.md` §6。
+对应 DNA 条目见 `voice-dna.md` §6。
 
 ---
 
@@ -239,7 +239,7 @@
 **沉淀到 Skill：**
 - `genres/news.md` H6（入口 + 通稿/加厚/结论前置）
 - `genres/longform-to-report.md`（多形式矩阵，中文形式名优先）
-- `account-brief.md` / `sourcing-checklist.md`（账号宪法与事实分级）
+- `account.md` / `sourcing-checklist.md`（账号宪法与事实分级）
 
 **可迁移纪律：**身份锚点先于论点是媒体默认；BBGTALK 按环境选形式，主号默认机制深读；用户要通稿则通稿并标摘要。
 
@@ -247,16 +247,16 @@
 
 ## 第七轮：运营真源口径回写
 
-已吸收运营真源中的**定位与边界**摘要，写入 `account-brief.md`、`sourcing-checklist.md`（S/A/B）、`SKILL.md` 硬规则。  
+已吸收运营真源中的**定位与边界**摘要，写入 `account.md`、`sourcing-checklist.md`（S/A/B）、`SKILL.md` 硬规则。  
 **未**把整份运营 SOP、全量 references、tools 迁入本仓库（避免双真源）；执行级选题门禁/爆款公式仍以本机运营真源为准。
 
 ---
 
 ## 第八轮：半自动学习流水线 + 知识类博主池（v1）
 
-**入口：** `references/learning/pipeline.md`  
-**图文源：** `sources-text.md`（含路透/彭博/WSJ/Forbes、虎嗅/36氪/钛媒体/雷锋网、机核/游研社/GameLook/IGN/游民等）  
-**视频池：** `sources-video-creators.md`（国内外知识类；**小Lin说 = 结构标杆，非 ACGN 题材对标**）  
+**入口：** `study/pipeline.md`  
+**图文源：** `sources/text.md`（含路透/彭博/WSJ/Forbes、虎嗅/36氪/钛媒体/雷锋网、机核/游研社/GameLook/IGN/游民等）  
+**视频池：** `sources/video-creators.md`（国内外知识类；**小Lin说 = 结构标杆，非 ACGN 题材对标**）  
 **工具：** `tools/learn_candidates.py` → 待审 CSV；人工批准后写技法卡，不存原文/成片。
 
 **v1 视频精读顺序：** 小Lin说近作（GTA + 热点对照，**非年度**）→ GMTK×2 → Asianometry×1 → 木鱼×1 → SEW/Geller×1 → Kurzgesagt/CGP Grey×1。
@@ -266,7 +266,7 @@
 ## 第九轮：成稿自检 + 结构范式沉淀（v1.1.0）
 
 - `draft-checklist.md`：交付前硬规则/文风/视频勾选  
-- 结构范式卡（非成片精读纪要）：`learning/cards/structure-xiaolin.md`、`structure-gmtk.md`  
+- 结构范式卡（非成片精读纪要）：`study/cards/structure-xiaolin.md`、`structure-gmtk.md`  
 - 视频分册补：长文→口播、一判多端、反模式、框架先行骨架  
 - 仍待主理人圈选具体成片后，用 `technique-card-video.md` 做精读回写  
 
@@ -292,7 +292,7 @@ Agent 按学习池自行访问公开页（章节 TOC / 公开文稿结构），�
 | `study-asianometry-tsmc-copper` | L3 | 卡点类比→约束→超车窗 |
 | `study-muyu-theme-cut` | L2 | 简介时间码切开剧情/解析 |
 
-边界见 `learning/public-study-limits.md`。未把联系邮箱等个人联络信息写入卡内。
+边界见 `study/public-study-limits.md`。未把联系邮箱等个人联络信息写入卡内。
 
 ---
 
@@ -304,7 +304,7 @@ Agent 按学习池自行访问公开页（章节 TOC / 公开文稿结构），�
 
 ## 第十三轮：公开 RSS 落地 + 成片暂缓（v1.3.2）
 
-本地「小Lin说视频训练素材」体积过大无法上传。约定成片/字幕库留本机；云端继续公开学习：已把探针确认的 feed 写入 `tools/feeds.example.txt` 与 `sources-text.md`。小Lin说近作技法卡仍以公开 TOC 为准，待轻量字幕再升 L3。
+本地「小Lin说视频训练素材」体积过大无法上传。约定成片/字幕库留本机；云端继续公开学习：已把探针确认的 feed 写入 `tools/feeds.example.txt` 与 `sources/text.md`。小Lin说近作技法卡仍以公开 TOC 为准，待轻量字幕再升 L3。
 
 ---
 

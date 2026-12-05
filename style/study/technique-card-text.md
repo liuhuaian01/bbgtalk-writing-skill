@@ -34,6 +34,6 @@
 （若同题改口播，哪一段必须改形态）
 
 ### 回写
-- [ ] reading-log
-- [ ] voice-and-dna / genres/xxx / platforms/xxx
+- [ ] study/reading-log
+- [ ] voice-dna / genres/xxx / platforms/xxx
 ```

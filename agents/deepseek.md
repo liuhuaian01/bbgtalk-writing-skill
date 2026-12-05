@@ -1,13 +1,13 @@
 # DeepSeek Harness 兼容说明
 
-本 Skill 为标准 Agent Skills **单层目录包**：`bbgtalk-writing/SKILL.md` + 同级 `references/`、`tools/`、相对路径资源。
+本 Skill 为标准 Agent Skills **单层目录包**：`bbgtalk-writing/SKILL.md` + 同级 `style/`、`tools/`、相对路径资源；通用撰写方法论依赖 `professional-writing` skill。
 
 ## 发现要求（DeepSeek Harness）
 
 - 技能名 kebab-case：`bbgtalk-writing`（与目录名一致）
 - 仅**一层**发现：`…/skills/bbgtalk-writing/SKILL.md`（勿再嵌套一层）
 - Frontmatter 含 `name`、`description`；可选 `whenToUse`、`metadata`、`user-invocable`
-- 参考文件用相对路径（如 `references/account-brief.md`），由 Agent 按需读取
+- 参考文件用相对路径（如 `style/account.md`），由 Agent 按需读取
 
 ## 推荐安装位置
 
@@ -22,7 +22,7 @@
 git clone https://github.com/liuhuaian01/bbgtalk-writing-skill.git .dsh/skills/bbgtalk-writing
 
 # 或 zip
-unzip bbgtalk-writing-1.5.0.zip -d .dsh/skills/
+unzip bbgtalk-writing-1.3.2.zip -d .dsh/skills/
 ```
 
 ## DSH 插件 / 技能市场

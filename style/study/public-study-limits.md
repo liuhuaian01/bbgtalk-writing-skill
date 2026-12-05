@@ -8,7 +8,7 @@ Agent **可以**自行访问学习对象的**公开**网站、播客页、视频
 - 记录：标题、时长、公开章节 TOC、简介里的结构承诺  
 - 在合法可见范围内读公开文稿/字幕片段，提炼「讲法」  
 - 跑 `tools/learn_candidates.py` 拉公开 RSS 标题进待审表  
-- 写成技法卡 / 结构范式卡，回写 `voice-and-dna` / `video/` / `reading-log`
+- 写成技法卡 / 结构范式卡，回写 `voice-dna` / `video/` / `study/reading-log`
 
 ## 不可以
 

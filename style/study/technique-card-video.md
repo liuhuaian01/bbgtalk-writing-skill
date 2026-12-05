@@ -30,7 +30,7 @@
 （若同题写成公众号，哪一段必须改形态）
 
 ### 回写
-- [ ] reading-log
+- [ ] study/reading-log
 - [ ] video/planning 或 scripts
-- [ ] voice-and-dna（若新稳定技法）
+- [ ] voice-dna（若新稳定技法）
 ```

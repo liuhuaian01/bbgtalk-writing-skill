@@ -38,4 +38,4 @@
 ### 回写
 
 - `genres/insight.md` / `genres/reviews.md` 产业评论骨架  
-- `learning/pipeline` 图文精读样例  
+- `study/pipeline` 图文精读样例  

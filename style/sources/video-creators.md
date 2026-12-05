@@ -11,7 +11,7 @@
 | B 领域近邻 | ACGN / 游戏 / 影视 / 科技产业向知识内容 |
 | C 手法参考 | 单点可借（叙事、视觉化、系列化），相关度或风险另标 |
 
-精读后填 `technique-card-video.md`，回写 `reading-log` / `video/`。
+精读后填 `technique-card-video.md`，回写 `study/reading-log` / `video/`。
 
 ---
 

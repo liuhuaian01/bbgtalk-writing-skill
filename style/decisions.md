@@ -1,0 +1,33 @@
+# BBGTALK 改稿 / 口径决策日志（append-only）
+
+> 追加，不改历史。每次主理人改稿、否写法、定口径、换对标，都追加一条，再定期蒸馏进 `style-index.md` / `voice-dna.md` / `hard-rules.md`。
+
+## 格式
+
+### YYYY-MM-DD 主题
+
+- 决定：…
+- 依据/场景：…
+- 沉淀到：style-index / voice-dna / hard-rules / columns / preferences / sources
+
+## 历史基线（从 study/reading-log 各轮提炼）
+
+### 2026-12-03 小Lin说改学近作
+
+- 决定：不拆年度盘点；改学近作 GTA 短商业叙事与秋冬热点对照。
+- 沉淀到：study/reading-log.md、study/cards/
+
+### 2026-12-03 公开学习边界
+
+- 决定：Agent 可访公开页提炼 ≤L3 技法；不存原文/成片；L4 须主理人确认。
+- 沉淀到：study/public-study-limits.md
+
+### 2026-12-05 视频精读补齐
+
+- 决定：补 GMTK 起承转结、Kurzgesagt 说明文冷开、SEW 纠错再评、GI 护城河。
+- 沉淀到：study/cards/、voice-dna.md
+
+### 2026-12-05 架构拆分
+
+- 决定：通用撰写方法论与 BBGTALK 文风分层；名单/栏目/喜好易变项单独维护。
+- 沉淀到：SKILL.md、style/

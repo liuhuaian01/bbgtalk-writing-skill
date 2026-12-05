@@ -30,4 +30,4 @@ https://www.economist.com/latest/rss.xml
 https://www.economist.com/science-and-technology/rss.xml
 https://www.economist.com/business/rss.xml
 
-# 失效时改本文件；深度说明见 references/learning/sources-text.md
+# 失效时改本文件；深度说明见 style/sources/text.md

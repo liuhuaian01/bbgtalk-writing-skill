@@ -4,7 +4,9 @@
   <img src="assets/icon.svg" width="120" height="120" alt="bbgtalk-writing icon" />
 </p>
 
-**BBGTALK 专用写作 Skill（v1.5.0）** — 选题策划与撰写；在体裁 / 平台 / 视频差异中稳定 BBGTALK 文风。
+**BBGTALK 专用写作 Skill（v2.0.0）** — 选题策划与撰写；在体裁 / 平台 / 视频差异中稳定 BBGTALK 文风。
+
+**架构：** 通用撰写方法论（独立的 `professional-writing` skill）＋ 本目录的 `style/`（BBGTALK 专属喜好与文风层）。改名单/栏目/喜好只动 `style/`，不碰通用 skill。
 
 **兼容：** Cursor · WorkBuddy · DeepSeek Harness · Claude Code · Codex  
 **许可：** 专有（Source Available，见 `LICENSE`） · **版权：** BBGTALK  
@@ -38,15 +40,27 @@ unzip bbgtalk-writing-*.zip -d .dsh/skills/
 
 ```text
 bbgtalk-writing/
-├── SKILL.md
+├── SKILL.md          # BBGTALK 入口：professional-writing + style/
 ├── LICENSE
 ├── CHANGELOG.md
 ├── README.md
-├── assets/          # icon.svg / icon.png
+├── assets/          # icon
 ├── agents/          # deepseek / workbuddy / openai 适配说明
 ├── tools/           # learn_candidates、feeds、pack_release
-└── references/      # 边界、路由、体裁、平台、视频、学习池
+└── style/           # BBGTALK 专属文风层
+    ├── account.md   # 定位 / 射程 / 边界 / 平台矩阵
+    ├── columns.md   # 栏目清单 + 状态（易变）
+    ├── preferences.md
+    ├── voice-dna.md
+    ├── style-index.md
+    ├── decisions.md
+    ├── hard-rules.md
+    ├── sources/     # 图文源 + 视频博主池名单（易变）
+    ├── examples/    # 金标准范文
+    └── study/       # 学习流水线 + 技法卡 + 阅读清单
 ```
+
+通用工艺（路由、体裁、平台、视频、标题、模板、去 AI 味、自检、技法库）在独立的 `professional-writing` skill 内，不在本目录。
 
 ---
 

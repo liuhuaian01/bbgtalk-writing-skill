@@ -1,15 +1,13 @@
 # Changelog
 
-## 1.5.0 — 2026-12-05
+## 2.0.0 — 2026-12-05
 
-### Added
+### Changed
 
-- **假靶 / 自我辩证**硬规则：禁止自设无人持有的「错误读法」再自我反驳；对立面须来自真实口径或事件分叉，否则直接立判断
-- `draft-checklist.md` / `rewrite-deai.md` / `voice-and-dna.md` 同步避坑检查与负例
-
-### Notes
-
-- 来自产业观察试写审稿：开篇「若只读成日本又砸钱搞动漫」属自说自话，已写入 Skill 禁区
+- 架构拆分：通用撰写方法论（路由 / 体裁 / 平台 / 视频 / 标题 / 模板 / 去 AI 味 / 自检）独立为 `professional-writing` skill；本 skill 只保留 BBGTALK 专属 `style/` 文风层。
+- `style/` 新增：`columns.md`、`preferences.md`、`style-index.md`、`decisions.md`、`hard-rules.md`、`examples/`；`sources/`、`study/` 归入文风层。
+- 新增去品牌化技法库 `professional-writing/references/techniques/`。
+- 文风维护机制：改稿 / 口径 → `decisions.md` → 蒸馏进 `style-index.md` / `voice-dna.md` / `hard-rules.md`。
 
 ## 1.4.0 — 2026-12-05
 

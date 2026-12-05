@@ -33,5 +33,5 @@
 
 ### 回写
 
-- `genres/reviews.md` / `voice-and-dna.md` 评论纪律可挂钩  
+- `genres/reviews.md` / `voice-dna.md` 评论纪律可挂钩  
 - 精读顺序第 5 项样本落地  

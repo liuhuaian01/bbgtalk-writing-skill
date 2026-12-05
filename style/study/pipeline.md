@@ -24,12 +24,12 @@
   → 粗打分 + 去重
   → 写出待审表（queue/ 或粘贴模板）
   → 主理人/编辑确认「精读」
-  → 技法卡回写 voice-and-dna / genres / video / reading-log
+  → 技法卡回写 voice-dna / genres / video / study/reading-log
 ```
 
 ### A. 图文
 
-见 `sources-text.md`。  
+见 `sources/text.md`。  
 打分维度（0–2 分累加，**默认 ≥4 进待审**；`--min-score` 可调）：
 
 | 维 | 看什么 |
@@ -43,9 +43,9 @@
 
 ### B. 视频（知识类博主）
 
-见 `sources-video-creators.md`。  
+见 `sources/video-creators.md`。  
 候选：博主池内近期公开视频 → 元数据粗筛 → 有字幕/ASR 再拆口播结构。  
-拆解输出：**视频技法卡**（钩子、框架、证据类型、节奏、收束、勿学项）→ 进 `reading-log` 或 `video/` 附录。
+拆解输出：**视频技法卡**（钩子、框架、证据类型、节奏、收束、勿学项）→ 进 `study/reading-log` 或 `video/` 附录。
 
 ---
 
@@ -57,7 +57,7 @@
 - 体裁标签：
 - 可借：…
 - 不借：…
-- 回写位置：voice-and-dna / genres/xxx / video/xxx
+- 回写位置：voice-dna / genres/xxx / video/xxx
 ```
 
 ---
@@ -67,8 +67,8 @@
 | 文件 | 用途 |
 |------|------|
 | `pipeline.md` | 本说明 |
-| `sources-text.md` | 图文源名单与抓取提示 |
-| `sources-video-creators.md` | 国内外知识类博主池 |
+| `sources/text.md` | 图文源名单与抓取提示 |
+| `sources/video-creators.md` | 国内外知识类博主池 |
 | `queue-template.md` | 待审表模板 |
 | `technique-card-video.md` | 单条视频拆解卡模板 |
 | `technique-card-text.md` | 单条图文拆解卡模板 |
