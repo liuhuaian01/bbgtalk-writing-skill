@@ -1,10 +1,10 @@
 ---
 name: bbgtalk-writing
 description: >-
-  BBGTALK 专用写作 skill：组合通用专业撰写方法论（professional-writing）与 BBGTALK
-  专属文风层（style/）。覆盖资讯、评论、商业报道与分析、采访、人物、行业洞察、产品研究、
-  评测（游戏/3C/影评/短剧）以及视频选题/脚本/口播的策划与初稿撰写，并保持 BBGTALK 文风；
-  也用于改写与去 AI 味。不做发布追踪或运营排期。
+  BBGTALK 多年从事新闻、内容相关工作，总结沉淀出的创作 skill。以通用专业撰写方法论（professional-writing）为底座，叠加 BBGTALK
+  专属文风层（style/），覆盖资讯、评论、商业报道与分析、采访、人物、行业洞察、产品研究、
+  评测（游戏/3C/影评/短剧）以及视频选题/脚本/口播的策划与初稿撰写；
+  也用于改写与去 AI 味。
 whenToUse: >-
   用户要为 BBGTALK 做选题策划、大纲、初稿、改写、去 AI 味，或按体裁/平台/视频口播
   差异写作且需保持 BBGTALK 文风时使用。
@@ -21,7 +21,7 @@ user-invocable: true
 
 # BBGTALK Writing
 
-**BBGTALK 专用写作 skill = 通用专业撰写方法论（`professional-writing`）＋ BBGTALK 文风层（`style/`）。**
+**BBGTALK 多年从事新闻、内容相关工作，总结沉淀出的创作 skill = 通用专业撰写方法论（`professional-writing`）＋ BBGTALK 文风层（`style/`）。**
 
 - 通用工艺（路由、体裁、平台、视频、标题、模板、去 AI 味、自检）：用 `professional-writing`，不在本 skill 重复维护。
 - BBGTALK 专属（定位、射程、边界、栏目、名单、喜好、文风、硬规则、对标、范文）：都在 `style/`。
