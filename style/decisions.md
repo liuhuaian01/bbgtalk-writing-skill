@@ -43,3 +43,8 @@
 - 决定：用 `metadata.source` + `tools/check_update.sh` 做上游比对；有新版本只告知、不自动覆盖 `style/` 定制。不做系统弹窗、不在写作流程催 GitHub Star。
 - 依据/场景：安装方需要知道是否过期；Skill 无 UI 弹窗能力，催星会打断写作且像运营骚扰。
 - 沉淀到：SKILL.md、hard-rules.md、tools/check_update.sh、README
+
+### 2026-12-05 取消打星相关
+
+- 决定：不做 GitHub Star 邀请（含 README 软性邀请与 Agent 话术）；相关规则与文案全部撤下。版本检查机制保留。
+- 沉淀到：SKILL.md、hard-rules.md、README、CHANGELOG
