@@ -22,7 +22,7 @@
 git clone https://github.com/liuhuaian01/bbgtalk-writing-skill.git .dsh/skills/bbgtalk-writing
 
 # 或 zip
-unzip bbgtalk-writing-1.3.2.zip -d .dsh/skills/
+unzip bbgtalk-writing-2.0.2.zip -d .dsh/skills/
 ```
 
 ## DSH 插件 / 技能市场
@@ -32,3 +32,13 @@ unzip bbgtalk-writing-1.3.2.zip -d .dsh/skills/
 - 本包是 **Agent Skill**（写作技能），不是 Cordis/npm 运行时插件；用 skills 目录安装，不要用 `dsh plugin add` 装本仓
 
 Harness 会扫描 `.dsh/skills`（优先）与 `.agents/skills`；两种路径任选其一即可，避免重复同名技能。
+
+## 检查更新
+
+```bash
+bash tools/check_update.sh
+# 有更新时：
+git -C .dsh/skills/bbgtalk-writing pull --ff-only origin main
+```
+
+勿在 Agent 流程中伪造弹窗或催 Star；版本提示以 `check_update.sh` / `SKILL.md` 第 0 步为准。

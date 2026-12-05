@@ -37,3 +37,9 @@
 - 决定：禁止自设无人持有的「错误读法」再自我反驳；对立面须来自真实口径或事件分叉，否则直接立判断。
 - 依据/场景：产业观察试写开篇「若只读成日本又砸钱搞动漫」被主理人否掉——读者没人这么说。
 - 沉淀到：hard-rules.md、SKILL.md 硬规则第 11 条、style-index.md、voice-dna.md
+
+### 2026-12-05 版本检查 + 不催 Star
+
+- 决定：用 `metadata.source` + `tools/check_update.sh` 做上游比对；有新版本只告知、不自动覆盖 `style/` 定制。不做系统弹窗、不在写作流程催 GitHub Star。
+- 依据/场景：安装方需要知道是否过期；Skill 无 UI 弹窗能力，催星会打断写作且像运营骚扰。
+- 沉淀到：SKILL.md、hard-rules.md、tools/check_update.sh、README
