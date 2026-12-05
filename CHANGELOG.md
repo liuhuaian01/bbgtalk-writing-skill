@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.0.2 — 2026-12-05
+
+### Added
+
+- `metadata.source` / `metadata.changelog`：标明上游仓库，便于版本比对
+- `tools/check_update.sh`：本地 vs GitHub `main` 的 `metadata.version` 比对（exit 0/1/2）
+- `SKILL.md` 调用顺序第 0 步：有网时提示更新、不自动覆盖 `style/` 定制
+- 硬规则与 `hard-rules.md`：禁止伪造弹窗、禁止在写作流程催 GitHub Star
+
+### Changed
+
+- README / `agents/deepseek.md`：强调 git 安装与升级命令；Star 仅作 README 软性邀请
+
 ## 2.0.1 — 2026-12-05
 
 ### Added

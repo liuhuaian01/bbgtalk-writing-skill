@@ -10,7 +10,9 @@ whenToUse: >-
 license: Proprietary
 metadata:
   author: BBGTALK
-  version: "2.0.1"
+  version: "2.0.2"
+  source: "https://github.com/liuhuaian01/bbgtalk-writing-skill"
+  changelog: "https://github.com/liuhuaian01/bbgtalk-writing-skill/blob/main/CHANGELOG.md"
   icon: "./assets/icon.svg"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
   visibility: public
@@ -27,6 +29,7 @@ user-invocable: true
 
 ## 调用顺序
 
+0. **版本检查（有网时）：** 跑 `bash tools/check_update.sh`（或读本文件 `metadata.version`，再拉 `metadata.source` 对应仓库 `main/SKILL.md` 比对）。若上游更高：用一两句话告知用户本地/上游版本与更新命令，**不自动覆盖**本地 `style/` 定制；然后继续写作。离线或检查失败则跳过，不阻断。
 1. 先用 `professional-writing` 做路由与工序：选题 → 体裁 → 平台 → 介质 → 成稿。
 2. 再套 `style/`：`account.md`（定位/边界）→ `voice-dna.md`（对标取舍）→ `hard-rules.md`（禁则）→ `style-index.md`（当前文风快照）。
 3. 交付前过 `professional-writing` 的 `draft-checklist.md`，并核对本 skill 的 `hard-rules.md`（含假靶检查）。
@@ -59,9 +62,17 @@ user-invocable: true
 9. **分发红线：** 抖音独家成片不得写成可同步其他视频平台。
 10. **产出是初稿**；不做发布催更或假数据复盘。
 11. **假靶 / 自我辩证（严禁）：**禁止自捏「若只读成×× / 很多人以为×× / 并不是砸钱而是」这类浅见，再郑重反驳。读者或材料没说过，就不要跟空气辩论。对立面须来自真实报道口径、当事人原话、可指认的流行读法，或事件本身的分叉；没有真实对立面时，**直接立判断**。细则见 `style/hard-rules.md`。
+12. **不伪造弹窗 / 不催 Star：**Skill 不能、也不应模拟系统弹窗。禁止在写作流程里定时/计次催 GitHub Star、好评或关注。README 可放一次软性邀请；仅当用户主动问「怎么支持」时再提仓库地址。
 
 ## 文风维护（持续吸收 / 定义 / 归纳 / 总结）
 
 1. 每次改稿、否写法、定口径 → 追加 `style/decisions.md`（不改历史）。
 2. 定期把反复出现的决策蒸馏进 `style/style-index.md` 与 `voice-dna.md` / `hard-rules.md`。
 3. 名单/栏目/喜好变了 → 只改 `columns.md` / `preferences.md` / `sources/`，不动 `professional-writing`。
+
+## 更新与安装
+
+- **推荐 git 安装**（便于检查与升级）：见 `README.md` / `agents/deepseek.md`。
+- **检查更新：** `bash tools/check_update.sh`（exit `1` = 有新版本）。
+- **升级：**在 skill 目录 `git pull --ff-only origin main`；若改过 `style/columns.md` / `preferences.md` / `sources/`，先备份再合并。
+- **不要**用 Skill 伪造「打星弹窗」或打断写作催好评。
