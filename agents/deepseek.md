@@ -22,7 +22,7 @@
 git clone https://github.com/liuhuaian01/bbgtalk-writing-skill.git .dsh/skills/bbgtalk-writing
 
 # 或 zip
-unzip bbgtalk-writing-1.3.2.zip -d .dsh/skills/
+unzip bbgtalk-writing-1.5.0.zip -d .dsh/skills/
 ```
 
 ## DSH 插件 / 技能市场

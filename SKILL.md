@@ -15,7 +15,7 @@ whenToUse: >-
 license: Proprietary
 metadata:
   author: BBGTALK
-  version: "1.4.0"
+  version: "1.5.0"
   icon: "./assets/icon.svg"
   platforms: "cursor, workbuddy, claude-code, codex, deepseek-harness"
   visibility: public
@@ -29,7 +29,7 @@ user-invocable: true
   <img src="assets/icon.svg" width="120" height="120" alt="bbgtalk-writing icon" />
 </p>
 
-**版本：** `1.4.0` · **许可：** 专有（Source Available）· 安装见 [README.md](README.md)
+**版本：** `1.5.0` · **许可：** 专有（Source Available）· 安装见 [README.md](README.md)
 
 ## 定位
 
@@ -92,6 +92,7 @@ user-invocable: true
 8. **评论：** 对事不对人；合作稿须披露。  
 9. **分发红线（写平台说明时）：** 抖音独家成片不得写成可同步其他视频平台。  
 10. **产出是初稿**；不做发布催更或假数据复盘。
+11. **假靶 / 自我辩证（严禁）：**禁止自捏「若只读成×× / 很多人以为×× / 并不是砸钱而是」这类浅见，再郑重反驳——读者或材料没说过，就不要跟空气辩论。对立面须来自真实报道口径、当事人原话、可指认的流行读法，或事件本身的分叉；没有真实对立面时，**直接立判断**。
 
 **文风是稳定目标，不是取消差异：** 体裁/平台/视频的写法差异见各分册；差异之上保持 BBGTALK 可辨识的判断姿态与禁区。字数、时长、钩子密度等为**偏好，可覆盖**。
 
@@ -112,7 +113,7 @@ HKR 默认至少两项。过信源检查。
 ### 2. 成稿与自检
 
 - 按该体裁/平台工序推进；核心判断清楚。  
-- 打开 `draft-checklist.md`：**A 硬规则不过不交**；再过文风 / 选题 / 形态（视频加 E 段）。  
+- 打开 `draft-checklist.md`：**A 硬规则不过不交**；再过文风 / 选题 / 形态（视频加 E 段）；过假靶检查。  
 - **风格一票否决：** 删掉品牌名后，还像有判断的人写的吗？还是平台万能腔？
 
 ## 输出约定
